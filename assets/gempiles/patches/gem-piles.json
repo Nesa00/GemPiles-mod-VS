@@ -1,0 +1,95 @@
+[
+  {
+    "file": "game:itemtypes/resource/gem-rough.json",
+    "op": "add",
+    "path": "/behaviorsByType",
+    "value": {}
+  },
+  {
+    "file": "game:itemtypes/resource/gem-rough.json",
+    "op": "add",
+    "path": "/behaviorsByType/*-diamond-rough",
+    "value": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Stacking",
+          "ctrlKey": false,
+          "stackingModel": "gempiles:item/diamond-pile",
+          "upSolid": false,
+          "modelItemsToStackSizeRatio": 8.0,
+          "stackingCapacity": 128,
+          "transferQuantity": 1,
+          "bulkTransferQuantity": 32,
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.1298,
+            "z2": 1
+          },
+          "cbScaleYByLayer": 0.03125
+        }
+      }
+    ]
+  },
+  {
+    "file": "game:itemtypes/resource/gem-rough.json",
+    "op": "add",
+    "path": "/behaviorsByType/*-emerald-rough",
+    "value": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Stacking",
+          "ctrlKey": false,
+          "stackingModel": "gempiles:item/emerald-pile",
+          "upSolid": false,
+          "modelItemsToStackSizeRatio": 8.0,
+          "stackingCapacity": 128,
+          "transferQuantity": 1,
+          "bulkTransferQuantity": 32,
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.1298,
+            "z2": 1
+          },
+          "cbScaleYByLayer": 0.03125
+        }
+      }
+    ]
+  },
+  {
+    "file": "game:itemtypes/resource/gem-rough.json",
+    "op": "add",
+    "path": "/behaviorsByType/*-olivine_peridot-rough",
+    "value": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Stacking",
+          "ctrlKey": false,
+          "stackingModel": "gempiles:item/olivine_peridot-pile",
+          "upSolid": false,
+          "modelItemsToStackSizeRatio": 8.0,
+          "stackingCapacity": 128,
+          "transferQuantity": 1,
+          "bulkTransferQuantity": 32,
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.1298,
+            "z2": 1
+          },
+          "cbScaleYByLayer": 0.03125
+        }
+      }
+    ]
+  }
+]
