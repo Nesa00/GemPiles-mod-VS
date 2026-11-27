@@ -6,7 +6,7 @@
     "Nesa"
   ],
   "description": "Allows stacking gems in dense ground piles up to 128 items per block.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "side": "Universal",
   "requiredOnClient": true,
   "requiredOnServer": true,
